@@ -1,0 +1,16 @@
+{
+  "teams": [
+    {
+      "id": "irregulars",
+      "name": "The Baker Street Irregulars",
+      "members": ["Wiggins", "Cartwright", "Simpson"],
+      "color": "#8B2E2E"
+    },
+    {
+      "id": "diogenes",
+      "name": "The Diogenes Club",
+      "members": ["Mycroft", "Langdale", "Sherrinford"],
+      "color": "#6B8E7F"
+    }
+  ]
+}

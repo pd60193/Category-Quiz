@@ -1,0 +1,36 @@
+.app-shell {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+
+.app-view {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-shell--loading,
+.app-shell--error {
+  display: grid;
+  place-items: center;
+  text-align: center;
+  gap: var(--sp-4);
+  padding: var(--sp-8);
+}
+
+.app-shell--loading .mono,
+.app-shell--error .mono {
+  font-family: var(--font-mono);
+  color: var(--parchment-dim);
+  letter-spacing: var(--ls-wide);
+  text-transform: uppercase;
+}
+
+.app-shell--error pre {
+  color: var(--burgundy-hi);
+  max-width: 80ch;
+  white-space: pre-wrap;
+}
+

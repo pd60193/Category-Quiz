@@ -1,0 +1,289 @@
+{
+  "title": "The Adventure of the Trivia Night",
+  "batchSize": 5,
+  "categories": [
+    {
+      "id": "chemistry",
+      "name": "Chemistry of Crime",
+      "icon": "🜍",
+      "blurb": "Of vials, reagents, and the science of detection.",
+      "questions": [
+        {
+          "id": "chem-1",
+          "prompt": "What does the following balance to?\n\n$$\\mathrm{H_2 + O_2 \\rightarrow H_2O}$$",
+          "answer": "$$2\\mathrm{H_2} + \\mathrm{O_2} \\rightarrow 2\\mathrm{H_2O}$$",
+          "points": 10,
+          "negativePoints": 0
+        },
+        {
+          "id": "chem-2",
+          "prompt": "**Identify the alkaloid** notorious in Victorian mystery fiction, derived from *Atropa belladonna*.",
+          "answer": "**Atropine** — a tropane alkaloid.",
+          "points": 20,
+          "negativePoints": 5
+        },
+        {
+          "id": "chem-3",
+          "prompt": "The compound pictured is a common poison in 1890s London. Name it.",
+          "answer": "Arsenic trioxide, $\\mathrm{As_2O_3}$.",
+          "points": 30,
+          "negativePoints": 10,
+          "media": [
+            {
+              "type": "image",
+              "src": "/media/placeholder-molecule.svg",
+              "caption": "Molecular diagram — placeholder"
+            }
+          ]
+        },
+        {
+          "id": "chem-4",
+          "prompt": "What is the pH of a 0.01 M solution of HCl?\n\n> Hint: $\\mathrm{pH} = -\\log[\\mathrm{H^+}]$",
+          "answer": "$\\mathrm{pH} = 2$",
+          "points": 40,
+          "negativePoints": 10
+        },
+        {
+          "id": "chem-5",
+          "prompt": "Name the Nobel-winning scientist pictured, famed for discovering radium and polonium.",
+          "answer": "Marie Skłodowska-Curie.",
+          "points": 50,
+          "negativePoints": 15,
+          "media": [
+            {
+              "type": "image",
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Marie_Curie_c1920.jpg/400px-Marie_Curie_c1920.jpg",
+              "caption": "Portrait — public domain"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ciphers",
+      "name": "Ciphers & Codes",
+      "icon": "⁂",
+      "blurb": "Hidden messages, substitutions, and the cryptographer's craft.",
+      "questions": [
+        {
+          "id": "cipher-1",
+          "prompt": "Decode this Caesar-shifted message (shift = 3):\n\n```\nWKH JDPH LV DIRRW\n```",
+          "answer": "**THE GAME IS AFOOT**",
+          "points": 10,
+          "negativePoints": 0
+        },
+        {
+          "id": "cipher-2",
+          "prompt": "In Conan Doyle's *The Adventure of the Dancing Men*, what does each figure represent?",
+          "answer": "A letter of the alphabet — a substitution cipher using stick figures in varying poses.",
+          "points": 20,
+          "negativePoints": 5
+        },
+        {
+          "id": "cipher-3",
+          "prompt": "What cipher is defined by the key-table:\n\n| | A | B | C | D | E |\n|---|---|---|---|---|---|\n| A | A | B | C | D | E |\n| B | B | C | D | E | F |\n| C | C | D | E | F | G |\n\nand enciphers by summing letter positions modulo 26?",
+          "answer": "The **Vigenère cipher** (tabula recta).",
+          "points": 30,
+          "negativePoints": 10
+        },
+        {
+          "id": "cipher-4",
+          "prompt": "Listen to this Morse transmission. What word is being sent?",
+          "answer": "**HOLMES** (placeholder — replace with actual audio).",
+          "points": 40,
+          "negativePoints": 10,
+          "media": [
+            {
+              "type": "audio",
+              "src": "/media/placeholder-morse.mp3",
+              "caption": "Morse clip — placeholder"
+            }
+          ]
+        },
+        {
+          "id": "cipher-5",
+          "prompt": "Name the WWII machine whose rotor-stepping cipher was broken at Bletchley Park.",
+          "answer": "The **Enigma machine**.",
+          "points": 50,
+          "negativePoints": 15
+        }
+      ]
+    },
+    {
+      "id": "logic",
+      "name": "Deductive Logic",
+      "icon": "⚯",
+      "blurb": "Puzzles of pure reason.",
+      "questions": [
+        {
+          "id": "logic-1",
+          "prompt": "> \"When you have eliminated the impossible, whatever remains, however improbable, must be the ____.\"\n\nComplete the quote.",
+          "answer": "**truth.** — Sherlock Holmes, *The Sign of the Four*.",
+          "points": 10,
+          "negativePoints": 0
+        },
+        {
+          "id": "logic-2",
+          "prompt": "Three suspects. Alice says Bob did it. Bob says Alice is lying. Carol says Bob is lying. Exactly one is telling the truth. Who is the culprit?",
+          "answer": "**Bob** is telling the truth; Alice lied; therefore Bob did *not* do it. The culprit is whoever Alice was framing falsely — but given the single-truth constraint, **Alice** is the culprit (she lied to deflect). *(Placeholder logic — verify before use.)*",
+          "points": 30,
+          "negativePoints": 10
+        },
+        {
+          "id": "logic-3",
+          "prompt": "Express De Morgan's Law in propositional logic.",
+          "answer": "$$\\lnot(A \\land B) \\equiv \\lnot A \\lor \\lnot B$$\n$$\\lnot(A \\lor B) \\equiv \\lnot A \\land \\lnot B$$",
+          "points": 20,
+          "negativePoints": 5
+        },
+        {
+          "id": "logic-4",
+          "prompt": "The envelope shows a footprint and a torn page. What can you deduce from the evidence?",
+          "answer": "Open-ended — the quizmaster judges. Typical answer: intruder was male, size 10, left-handed, in a hurry.",
+          "points": 40,
+          "negativePoints": 10,
+          "media": [
+            {
+              "type": "image",
+              "src": "/media/placeholder-evidence.svg",
+              "caption": "Evidence — placeholder"
+            },
+            {
+              "type": "image",
+              "src": "/media/placeholder-footprint.svg",
+              "caption": "Footprint — placeholder"
+            }
+          ]
+        },
+        {
+          "id": "logic-5",
+          "prompt": "Name the fallacy: *\"He can't be the murderer — he's such a nice chap!\"*",
+          "answer": "**Appeal to character** (ad hominem in reverse) — fallacy of irrelevance.",
+          "points": 50,
+          "negativePoints": 15
+        }
+      ]
+    },
+    {
+      "id": "literature",
+      "name": "Literary Mysteries",
+      "icon": "✒",
+      "blurb": "The detectives of ink and page.",
+      "questions": [
+        {
+          "id": "lit-1",
+          "prompt": "Who wrote *The Murders in the Rue Morgue* — often credited as the first detective story?",
+          "answer": "**Edgar Allan Poe**, 1841.",
+          "points": 10,
+          "negativePoints": 0
+        },
+        {
+          "id": "lit-2",
+          "prompt": "In Agatha Christie's *Murder on the Orient Express*, how many passengers are involved in the crime?",
+          "answer": "**Twelve** — one for each juror.",
+          "points": 20,
+          "negativePoints": 5
+        },
+        {
+          "id": "lit-3",
+          "prompt": "Name the detective created by **Dorothy L. Sayers**.",
+          "answer": "**Lord Peter Wimsey**.",
+          "points": 30,
+          "negativePoints": 10
+        },
+        {
+          "id": "lit-4",
+          "prompt": "Watch this clip. Name the 1944 film noir adaptation based on James M. Cain's novel.",
+          "answer": "**Double Indemnity**, directed by Billy Wilder.",
+          "points": 40,
+          "negativePoints": 10,
+          "media": [
+            {
+              "type": "video",
+              "src": "/media/placeholder-film.mp4",
+              "caption": "Film noir clip — placeholder"
+            }
+          ]
+        },
+        {
+          "id": "lit-5",
+          "prompt": "What is the title of the first Sherlock Holmes novel?",
+          "answer": "***A Study in Scarlet***, published 1887.",
+          "points": 50,
+          "negativePoints": 15
+        }
+      ]
+    },
+    {
+      "id": "observation",
+      "name": "The Art of Observation",
+      "icon": "👁",
+      "blurb": "\"You see, but you do not observe.\"",
+      "questions": [
+        {
+          "id": "obs-1",
+          "prompt": "How many steps lead up to 221B Baker Street?",
+          "answer": "**Seventeen.** (Holmes, *A Scandal in Bohemia*.)",
+          "points": 10,
+          "negativePoints": 0
+        },
+        {
+          "id": "obs-2",
+          "prompt": "Study the image. How many pipes are on the mantelpiece?",
+          "answer": "**Three** (placeholder — replace with actual image).",
+          "points": 20,
+          "negativePoints": 5,
+          "media": [
+            {
+              "type": "image",
+              "src": "/media/placeholder-mantel.svg",
+              "caption": "Mantelpiece — placeholder"
+            }
+          ]
+        },
+        {
+          "id": "obs-3",
+          "prompt": "Identify the sound.",
+          "answer": "A **hansom cab** approaching on cobblestones (placeholder audio).",
+          "points": 30,
+          "negativePoints": 10,
+          "media": [
+            {
+              "type": "audio",
+              "src": "/media/placeholder-cab.mp3",
+              "caption": "Ambient clip — placeholder"
+            }
+          ]
+        },
+        {
+          "id": "obs-4",
+          "prompt": "Below are three pocket-watches. Which one has been recently wound?\n\n*(Quizmaster reveals visual clue.)*",
+          "answer": "The one with the minute hand fractionally past the hour — indicating recent winding (placeholder).",
+          "points": 40,
+          "negativePoints": 10,
+          "media": [
+            {
+              "type": "image",
+              "src": "/media/placeholder-watch-1.svg"
+            },
+            {
+              "type": "image",
+              "src": "/media/placeholder-watch-2.svg"
+            },
+            {
+              "type": "image",
+              "src": "/media/placeholder-watch-3.svg"
+            }
+          ]
+        },
+        {
+          "id": "obs-5",
+          "prompt": "Name the physical detail Holmes used to identify a man's profession in *The Sign of the Four* — derived from the calluses on his hands.",
+          "answer": "A **sailor** — tattoo of a fish, calloused hands, distinctive gait.",
+          "points": 50,
+          "negativePoints": 15
+        }
+      ]
+    }
+  ]
+}

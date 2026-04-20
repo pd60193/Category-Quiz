@@ -1,0 +1,44 @@
+.gas-glow {
+  position: relative;
+  display: block;
+}
+
+.gas-glow__halo {
+  position: absolute;
+  inset: -20%;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity var(--dur-med) var(--ease-silk);
+  background: radial-gradient(
+    ellipse at center,
+    rgba(224, 187, 125, 0.35) 0%,
+    rgba(224, 187, 125, 0.14) 30%,
+    rgba(224, 187, 125, 0.04) 55%,
+    transparent 75%
+  );
+  filter: blur(18px);
+  z-index: 0;
+}
+
+.gas-glow--soft .gas-glow__halo { inset: -15%; }
+.gas-glow--strong .gas-glow__halo {
+  inset: -30%;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(224, 187, 125, 0.55) 0%,
+    rgba(224, 187, 125, 0.2) 35%,
+    rgba(224, 187, 125, 0.06) 60%,
+    transparent 80%
+  );
+}
+
+.gas-glow:hover > .gas-glow__halo,
+.gas-glow:focus-within > .gas-glow__halo {
+  opacity: 1;
+}
+
+.gas-glow__body {
+  position: relative;
+  z-index: 1;
+}

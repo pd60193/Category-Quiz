@@ -1,0 +1,170 @@
+.marking-grid {
+  display: grid;
+  gap: 1px;
+  background: rgba(184, 147, 90, 0.18);
+  border: var(--border-brass);
+  border-radius: var(--r-md);
+  overflow: hidden;
+}
+
+.marking-grid__corner {
+  background: var(--moss-hi);
+  padding: var(--sp-4);
+}
+
+.marking-grid__team-head {
+  background: linear-gradient(180deg, rgba(184, 147, 90, 0.12), rgba(0, 0, 0, 0.22));
+  padding: var(--sp-4) var(--sp-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+  text-align: center;
+  align-items: center;
+  border-left: 3px solid var(--team-color);
+}
+
+.marking-grid__team-name {
+  font-family: var(--font-display);
+  font-size: var(--fs-md);
+  color: var(--brass-hi);
+  letter-spacing: var(--ls-head);
+}
+
+.marking-grid__team-members {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  letter-spacing: var(--ls-wide);
+  color: var(--parchment-dim);
+  text-transform: uppercase;
+}
+
+.marking-grid__q {
+  background: var(--moss);
+  padding: var(--sp-4) var(--sp-5);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-4);
+}
+
+.marking-grid__q-label {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+}
+
+.marking-grid__q-cat {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  letter-spacing: var(--ls-wide);
+  color: var(--parchment-dim);
+  text-transform: uppercase;
+}
+
+.marking-grid__q-id {
+  font-family: var(--font-display);
+  font-size: var(--fs-md);
+  color: var(--parchment);
+  letter-spacing: var(--ls-head);
+}
+
+.marking-grid__q-points {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+  min-width: 80px;
+}
+
+.marking-grid__q-points-val {
+  font-family: var(--font-display);
+  font-size: var(--fs-lg);
+  color: var(--brass-hi);
+  line-height: 1;
+}
+
+.marking-grid__q-points-unit {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  letter-spacing: var(--ls-wide);
+  color: var(--parchment-dim);
+  text-transform: uppercase;
+}
+
+.marking-grid__q-neg {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: var(--ls-head);
+  text-transform: uppercase;
+  color: var(--burgundy-hi);
+  margin-top: var(--sp-1);
+}
+
+.marking-grid__cell {
+  background: var(--moss);
+  padding: var(--sp-3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-3);
+}
+
+.marking-grid__btn {
+  all: unset;
+  cursor: pointer;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 1px solid rgba(236, 224, 194, 0.18);
+  color: var(--parchment-dim);
+  transition:
+    transform var(--dur-fast) var(--ease-silk),
+    background var(--dur-fast) var(--ease-silk),
+    color var(--dur-fast) var(--ease-silk),
+    border-color var(--dur-fast) var(--ease-silk),
+    box-shadow var(--dur-fast) var(--ease-silk);
+}
+
+.marking-grid__btn:hover {
+  transform: translateY(-1px);
+  color: var(--parchment);
+  border-color: rgba(236, 224, 194, 0.4);
+}
+
+.marking-grid__btn:focus-visible {
+  outline: 2px solid var(--brass-hi);
+  outline-offset: 2px;
+}
+
+.marking-grid__btn--yes.is-active {
+  color: var(--ink);
+  background: var(--absinthe);
+  border-color: var(--absinthe);
+  box-shadow: 0 0 24px rgba(126, 165, 147, 0.45);
+}
+
+.marking-grid__btn--no.is-active {
+  color: var(--parchment);
+  background: var(--burgundy);
+  border-color: var(--burgundy-hi);
+  box-shadow: 0 0 24px rgba(196, 69, 69, 0.35);
+}
+
+@media (max-width: 900px) {
+  .marking-grid {
+    grid-template-columns: 1fr !important;
+  }
+  .marking-grid__corner {
+    display: none;
+  }
+  .marking-grid__q {
+    border-top: var(--border-brass);
+  }
+  .marking-grid__team-head {
+    border-left: none;
+    border-top: 3px solid var(--team-color);
+  }
+}

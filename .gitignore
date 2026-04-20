@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.DS_Store
+.env
+.env.local
+
+# runtime session state — do NOT commit in-progress game state
+data/session.json
+data/session.json.tmp
+
+# editor
+.vscode/
+.idea/
+
+# logs
+*.log
+npm-debug.log*
